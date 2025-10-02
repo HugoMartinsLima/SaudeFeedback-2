@@ -1,0 +1,29 @@
+{
+  "name": "sistema-avaliacoes-hospitalares",
+  "version": "1.0.0",
+  "description": "Sistema backend para análise de avaliações de pacientes sobre funcionários e setores hospitalares",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "nodemon --watch src --exec ts-node src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "start:prod": "npm run build && npm start"
+  },
+  "keywords": ["hospital", "avaliacoes", "analytics", "saude"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.6.2",
+    "@types/oracledb": "^6.9.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-validator": "^7.2.1",
+    "nodemon": "^3.1.10",
+    "oracledb": "^6.9.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
